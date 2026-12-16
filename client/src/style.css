@@ -83,8 +83,8 @@ body {
 /* Intro & Search */
 .intro { text-align: center; padding: 48px 0 26px; }
 .eyebrow { color: var(--blue); margin: 0 0 12px; }
-h1 { font: 600 clamp(38px, 6vw, 58px) Outfit, sans-serif; letter-spacing: -2px; margin: 0; }
-h1 span { color: var(--blue); }
+h1 { color: #000000; font: 600 clamp(38px, 6vw, 58px) Outfit, sans-serif; letter-spacing: -2px; margin: 0; }
+h1 span { color: #000000; }
 .subtitle { color: var(--muted); margin: 10px 0 25px; font-size: 15px; }
 
 .search-area { max-width: 650px; margin: 0 auto; position: relative; }

@@ -254,9 +254,7 @@ export default function App() {
 
         <main>
           <section className="intro">
-            <p className="eyebrow">YOUR DAILY WEATHER COMPANION</p>
-            <h1>Find your <span>forecast.</span></h1>
-            <p className="subtitle">Clear skies or rainy days, know what’s coming next — plus live weather nearby.</p>
+            <h1>Find your forecast.</h1>
 
             <SearchBar
               city={city}
