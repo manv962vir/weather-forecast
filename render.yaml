@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: skycast-mern
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm install --prefix client && npm run build --prefix client
+    startCommand: npm start
+    healthCheckPath: /health
